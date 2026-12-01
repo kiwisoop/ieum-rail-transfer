@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { schedule, trainPosition, routePlan } from './journey.mjs';
+import { schedule, trainPosition, routePlan, transferSummary } from './journey.mjs';
 
 test('정상·지연의 간격은 15분·5분이고 다음 열차 출발은 같다', () => {
   assert.equal(schedule().gap, 15);
@@ -77,4 +77,16 @@ test('화살표는 이동 방향을 따르고 시설 앞에서는 복귀 경로�
   const platform=stationGuide({floor:'4'});
   assert.ok(platform.includes('rotate(0)'));
   assert.ok(platform.includes('rotate(180)'));
+});
+
+test('환승 카드는 간격·바로 환승 도보·이동 후 시간을 나눠 계산한다', () => {
+  const normal = transferSummary();
+  const late = transferSummary(true);
+  assert.equal(normal.gap, 15);
+  assert.equal(normal.walk, Math.ceil(routePlan().walking));
+  assert.equal(normal.walk, 4);
+  assert.equal(normal.left, 11);
+  assert.equal(late.gap, 5);
+  assert.equal(late.walk, normal.walk);
+  assert.equal(late.left, 1);
 });

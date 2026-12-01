@@ -36,6 +36,13 @@ export function trainPosition(at, delayed = false) {
   };
 }
 
+// 승차권·환승 카드용 요약: 시각 간격과 바로 환승 도보시간을 나눠 보여주기 위한 값 (시설 이용·대기시간 제외)
+export function transferSummary(delayed = false) {
+  const s = schedule(delayed);
+  const walk = Math.ceil(routePlan({ location: 'platform' }).walking);
+  return { arrival: s.arrival, departure: s.departure, gap: s.gap, walk, left: s.gap - walk };
+}
+
 // shortcut: 동선과 구간 길이는 시안용 가정이며, 실측 도면을 확보하면 실제 보행 연결과 거리로 교체한다.
 export function routePlan({ facility = 'none', location = 'platform', speed = 1.2, stay = facilities[facility]?.stay, wait = null, available = 15 } = {}) {
   if (!Object.hasOwn(facilities, facility) || !['platform', 'hall', 'facility'].includes(location) ||

@@ -21,3 +21,25 @@
 
 .floor-link { margin-top: .6rem; }
 .delay-explanation .secondary { margin-bottom: .6rem; }
+
+/* 2026-12 발표 전 개선: 간격·도보·이동 후 시간 분리, 지연 전후 값, 상단 운행 상황 전환 */
+.connection-times .was{display:block;font-size:11px;color:#9e5c19;margin:-3px 0 2px}
+.connection-times .was span[aria-hidden]{display:inline;margin:0 0 0 3px;color:#b89a7c}
+.connection-times .was s,.gap-breakdown s{color:#8b7d70;font-weight:500}
+.gap-breakdown{margin:0;padding:11px 0 9px;border-block:1px solid #d7e9f0;display:grid;gap:7px}
+.gap-breakdown div{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:12px}
+.gap-breakdown dt{color:#4f6b7a}
+.gap-breakdown dd{margin:0;font-size:11px;color:#8b7d70;white-space:nowrap}
+.gap-breakdown strong{font-size:17px;color:#08688e;letter-spacing:-.4px;font-variant-numeric:tabular-nums}
+.gap-breakdown .left{padding-top:8px;border-top:1px dashed #cfe3eb}
+.gap-breakdown .left dt{font-weight:650;color:#1f3342}
+.gap-breakdown .left strong{font-size:21px;color:#075477}
+.gap-hint{font-size:10px;color:var(--muted);margin:7px 0 0;text-align:right}
+.delay-toggle{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;padding:10px 12px;background:white;border:1px solid var(--line);border-radius:10px;font-size:12px;color:#1f3342;font-weight:600}
+.delay-toggle small{display:block;font-size:10px;font-weight:400;color:#7e919d;margin-top:2px}
+.delay-toggle .segmented{flex:0 0 auto;width:190px}
+.delay-toggle .segmented button{min-height:44px}
+.countdown small{display:block;font-size:10px;color:var(--muted);margin-top:4px}
+.walking-left{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 0 2px;font-size:11px;color:#607d8e}
+.walking-left strong{font-size:16px;color:#075477;white-space:nowrap}
+@media(max-width:359px){.delay-toggle{flex-direction:column;align-items:stretch}.delay-toggle .segmented{width:auto}}
