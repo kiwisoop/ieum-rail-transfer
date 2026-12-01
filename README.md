@@ -5,11 +5,11 @@
 목포에서 부산으로 가는 승객이 첫 열차 안에서 승차권을 열면 오송 도착 예정시각, 다음 열차의 출발시각과 승차홈을 함께 확인하는 모바일 웹 프로토타입입니다. 휴먼컴퓨터인터페이스 과제 08이며, 승차권·지연 상황·시설 정보는 가상의 체험 자료입니다.
 
 <p align="center">
-  <img src="assets/screenshots/website.png" alt="나의 티켓 화면: 목포 → 오송 승차권과 오송 환승 안내" width="260">
-  <img src="assets/screenshots/facilities.png" alt="시설 경유 안내 화면: 바로 환승 도보 약 4분과 시설별 추가 소요시간" width="260">
-  <img src="assets/screenshots/transfer.png" alt="환승 안내 화면: 오송 도착 14:10, 다음 열차 출발 14:25, 환승 간격 15분" width="260">
+  <img src="assets/screenshots/website.png" alt="나의 티켓 화면(시간표대로): 오송 도착 14:10, 다음 열차 14:25, 도착·출발 간격 15분, 바로 환승 도보 약 4분, 이동 후 남는 시간 약 11분" width="260">
+  <img src="assets/screenshots/transfer.png" alt="환승 안내 화면(10분 지연): 도착 14:10에서 14:20으로, 간격 15분에서 5분으로, 이동 후 남는 시간 약 11분에서 약 1분으로 바뀐 값을 함께 표시" width="260">
+  <img src="assets/screenshots/facilities.png" alt="시설 경유 안내 화면(10분 지연): 간격 5분, 편의점 경유 도보만 약 8분이라 바로 환승 경로 보기 버튼 표시" width="260">
 </p>
-<p align="center"><sub>나의 티켓 · 시설 경유 안내 · 환승 안내</sub></p>
+<p align="center"><sub>나의 티켓(시간표대로) · 환승 안내(10분 지연) · 시설 경유 안내(10분 지연)</sub></p>
 
 ## 실행
 
