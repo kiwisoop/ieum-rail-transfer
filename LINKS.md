@@ -32,6 +32,8 @@ GitHub Pages에 배포되어 있어 별도 설치 없이 휴대폰이나 PC 브�
 - [배포된 웹사이트 실행](https://kiwisoop.github.io/ieum-rail-transfer/)
 - [모바일 화면 바로 열기](https://kiwisoop.github.io/ieum-rail-transfer/mobile/)
 
+- [시연 영상 보기 (1분 27초)](https://github.com/kiwisoop/ieum-rail-transfer/blob/main/assets/demo/demo.mp4)
+
 체험할 수 있는 내용은 다음과 같다.
 
 1. 두 구간 승차권 사이의 환승 카드에서 도착·출발 간격 15분, 바로 환승 도보 약 4분, 이동 후 남는 시간 약 11분을 확인한다.
